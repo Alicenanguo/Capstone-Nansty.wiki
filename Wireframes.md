@@ -6,4 +6,6 @@
 * Login/Sign Up Form
 Background Color: `#fff`
 
-![WeChatfc1c88f83fd4fe3e3ac585298f8b5fe8](https://user-images.githubusercontent.com/106508822/208738833-ed9d48f4-047a-414f-aaf3-7d21f1e46b50.png)
+## Home Page
+
+![WeChat84a5ac1d553a36eab48c08dd7ca5da6e](https://user-images.githubusercontent.com/106508822/208739020-12ae9a39-ed6b-4518-83e0-1356891356a1.png)
