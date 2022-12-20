@@ -17,3 +17,6 @@ Background Color: `#fff`
 ## Sign in Model
 
 ![WeChatcdea5ed26b3a0573dc7ac7b8534c6f96](https://user-images.githubusercontent.com/106508822/208743589-659df06b-8010-4c0e-8453-ca2aa7c55333.png)
+
+## Product derail page
+![WeChat8679d3cf0964a16f3850be47d431a354](https://user-images.githubusercontent.com/106508822/208745590-00d08d48-7814-4d20-8234-f482e6fdffc2.png)
