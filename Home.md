@@ -1,2 +1,2 @@
-Welcome to the Capstone wiki!
+Welcome to the Nansty repo wiki!
 
