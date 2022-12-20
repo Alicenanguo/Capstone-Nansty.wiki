@@ -20,3 +20,7 @@ Background Color: `#fff`
 
 ## Product derail page
 ![WeChat8679d3cf0964a16f3850be47d431a354](https://user-images.githubusercontent.com/106508822/208745590-00d08d48-7814-4d20-8234-f482e6fdffc2.png)
+
+## Reviews
+
+![WeChatb8728fa9f043b8347386e7832569574d](https://user-images.githubusercontent.com/106508822/208750004-85e7567b-1ab5-4a24-9df3-eade878188fc.png)
