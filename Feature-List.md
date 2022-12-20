@@ -1,6 +1,7 @@
+# MVP Feature List
+
 Nansty, an online marketplace that connects sellers with buyers. It is primarily used for selling vintage items, handmade goods, art, and crafts.
 
-# MVP Feature List
 ## 1.Users
 * Users can create an account with firstname, lastname, username, email address, and password. 
 * Validation response will be provided when inputs are invalid and when error occur.
