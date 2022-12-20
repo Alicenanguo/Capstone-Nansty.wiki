@@ -13,3 +13,7 @@ Background Color: `#fff`
 ## Sign up Model
 
 ![WeChat78847cc209c7d474407276f8cc71c368](https://user-images.githubusercontent.com/106508822/208741383-e47ea126-4b7f-48fd-93cf-718ba851c565.png)
+
+## Sign in Model
+
+![WeChatcdea5ed26b3a0573dc7ac7b8534c6f96](https://user-images.githubusercontent.com/106508822/208743589-659df06b-8010-4c0e-8453-ca2aa7c55333.png)
