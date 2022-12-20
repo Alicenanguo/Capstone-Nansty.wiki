@@ -19,9 +19,20 @@ Nansty, an online marketplace that connects sellers with buyers. It is primarily
 * Logged in user can edit and delete their own reviews.
 * Logged in user can view all reviews made by themselves under "my review" page.
 
-# Cart
+# Future Features
+## 4.Cart
 * Users can access and view shopping cart.
 * Users can add, change quantity, remove product in the shopping cart.
 * Logged in user can checkout and complete the order.
 * Users as guests will be asked to log in or sign up when they want to checkout.
+
+## 5.Orders
+* Logged in users can view all their orders through "my orders".
+* Logged in users can cancel orders they made.
+
+# Bonus Features
+## 6.AWS Implementation
+* When submitting a post, logged in users can upload image files of approved file extensions.
+## 7.Search
+* users can find the products by keywords through the search bar.
 
